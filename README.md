@@ -51,8 +51,8 @@ If the face is not recognized, the system falls back to **RFID card authenticati
 
 ### 1. Clone the repo  
 ```bash
-git clone https://github.com/yourusername/smart-access-control.git
-cd smart-access-control
+git clone https://github.com/ikxo3/Smart_Access_Control.git
+cd  Smart_Access_Control
 ```
 
 ### 2. Install dependencies  
@@ -62,13 +62,13 @@ pip install -r requirements.txt
 
 ### 3. Run the PC Vision Client  
 ```bash
-cd vision_client
+cd client
 python main.py
 ```
 
 ### 4. Run the Django server on Raspberry Pi  
 ```bash
-cd backend_rpi
+cd Smart_Access_Control
 python manage.py runserver 0.0.0.0:8000
 ```
 
